@@ -1,0 +1,15 @@
+com\mycompany\javaactivity\model\LoginModel.class
+com\mycompany\javaactivity\model\User.class
+com\mycompany\javaactivity\ui\Login.class
+com\mycompany\javaactivity\service\LoginManager.class
+com\mycompany\javaactivity\ui\Admin.class
+com\mycompany\javaactivity\ui\Customer.class
+com\mycompany\javaactivity\service\Impl\LoginImpl.class
+com\mycompany\javaactivity\service\Impl\ProductImpl.class
+com\mycompany\javaactivity\service\ProductManager.class
+com\mycompany\javaactivity\model\Order.class
+com\mycompany\javaactivity\service\Impl\OrderImpl.class
+com\mycompany\javaactivity\ui\Welcome.class
+com\mycompany\javaactivity\model\Product.class
+com\mycompany\javaactivity\service\OrderManager.class
+com\mycompany\javaactivity\JavaActivity.class
